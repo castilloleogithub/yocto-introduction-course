@@ -1,0 +1,20 @@
+=== modinfo hello_nc.ko ===
+filename:       /home/nc/iomico/yocto-introduction-course-iomico/04-modules/hello_nc.ko
+description:    L4 homework: greet me by name at load time
+author:         nc
+license:        GPL
+srcversion:     F174103048EF13D843546EA
+depends:        
+name:           hello_nc
+vermagic:       6.18.70-v8-nc SMP preempt mod_unload modversions aarch64
+parm:           name:Name to greet (string, shown under /sys/module/hello_nc/parameters/name) (charp)
+
+=== modinfo crashme.ko ===
+filename:       /home/nc/iomico/yocto-introduction-course-iomico/04-modules/crashme.ko
+description:    L4 homework: deliberate kernel crash on load (manual insmod ONLY)
+author:         nc
+license:        GPL
+srcversion:     143E7626F0E59A1CA942084
+depends:        
+name:           crashme
+vermagic:       6.18.70-v8-nc SMP preempt mod_unload modversions aarch64

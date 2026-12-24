@@ -1,0 +1,26 @@
+~ # echo === CHECKPOINT 4: module loaded AT BOOT (no commands typed) ===
+/bin/sh: syntax error: unexpected "("
+~ # lsmod
+hello_nc 12288 0 - Live 0xffffffd922be5000 (O)
+~ # cat /sys/module/hello_nc/parameters/name
+nc
+~ # dmesg | grep -i -E "hello_nc|Hello"
+[    2.439781] hello_nc: loading out-of-tree module taints kernel.
+[    2.447052] Hello, nc! (hello_nc loaded)
+~ # echo === CHECKPOINT 1: inspect the .ko we were handed ===
+---- (checkpoint 2 refusal) ----
+~ # echo === CHECKPOINT 2: try to load it ===
+=== CHECKPOINT 2: try to load it ===
+~ # insmod /root/mismatched.ko; echo "insmod exit code: $?"
+insmod: can't insert '/root/mismatched.ko': invalid parameter
+[   11.598910] provided: disagrees about version of symbol _printk
+[   11.599021] provided: Unknown symbol _printk (err -22)
+insmod exit code: 1
+~ # dmesg | tail -6
+[    2.349703]     HOME=/
+[    2.349714]     TERM=linux
+[    2.439781] hello_nc: loading out-of-tree module taints kernel.
+[    2.447052] Hello, nc! (hello_nc loaded)
+[   11.598910] provided: disagrees about version of symbol _printk
+[   11.599021] provided: Unknown symbol _printk (err -22)
+~ # echo === CHECKPOINT 3: manual load cycle of MY module ===

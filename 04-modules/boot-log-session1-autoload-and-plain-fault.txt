@@ -1,0 +1,357 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000] Linux version 6.18.70-v8-nc (nc@nc) (aarch64-linux-gnu-gcc (Debian 16.2.0-8) 16.2.0, GNU ld (GNU Binutils for Debian) 2.47.50.20261212) #2 SMP PREEMPT Thu Dec 24 10:02:28 -03 2026
+[    0.000000] KASLR enabled
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x000000005fffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x5fefb240-0x5fefdfbf]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x000000005fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000005fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000005fffffff]
+[    0.000000] cma: Reserved 5 MiB at 0x000000005ec00000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 33 pages/cpu s96664 r8192 d30312 u135168
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: Spectre-v3a
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: ARM erratum 834220
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] CPU features: detected: ARM erratum 832075
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: console=ttyAMA0 rdinit=/init
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 131072
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] ftrace: allocating 47254 entries in 186 pages
+[    0.000000] ftrace: allocated 186 pages with 5 groups
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=4 to nr_cpu_ids=1.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+[    0.000000] RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] RCU Tasks Rude: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] RCU Tasks Trace: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000076] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.008896] Console: colour dummy device 80x25
+[    0.011276] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.011473] pid_max: default: 32768 minimum: 301
+[    0.013630] LSM: initializing lsm=capability
+[    0.016610] VFS: Disk quotas dquot_6.6.0
+[    0.016709] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.017163] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.017205] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.062054] rcu: Hierarchical SRCU implementation.
+[    0.062109] rcu: 	Max phase no-delay instances is 1000.
+[    0.067965] EFI services will not be available.
+[    0.068820] smp: Bringing up secondary CPUs ...
+[    0.069582] smp: Brought up 1 node, 1 CPU
+[    0.069614] SMP: Total of 1 processors activated.
+[    0.070183] CPU: All CPU(s) started at EL1
+[    0.071362] CPU features: detected: 32-bit EL0 Support
+[    0.071384] CPU features: detected: 32-bit EL1 Support
+[    0.071457] CPU features: detected: CRC32 instructions
+[    0.071696] CPU features: detected: PMUv3
+[    0.083083] alternatives: applying system-wide alternatives
+[    0.109275] Memory: 474480K/524288K available (15296K kernel code, 2450K rwdata, 5144K rodata, 2048K init, 513K bss, 38116K reserved, 8192K cma-reserved)
+[    0.137252] devtmpfs: initialized
+[    0.158897] Enabled cp15_barrier support
+[    0.159024] Enabled setend support
+[    0.162344] posixtimers hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.162699] futex hash table entries: 256 (16384 bytes on 1 NUMA nodes, total 16 KiB, linear).
+[    0.165390] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.165468] 0 pages in range for non-PLT usage
+[    0.165521] 517856 pages in range for PLT usage
+[    0.168984] pinctrl core: initialized pinctrl subsystem
+[    0.177616] DMI not present or invalid.
+[    0.192760] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.205086] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.205991] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.206573] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.206836] audit: initializing netlink subsys (disabled)
+[    0.210485] audit: type=2000 audit(0.188:1): state=initialized audit_enabled=0 res=1
+[    0.212776] thermal_sys: Registered thermal governor 'step_wise'
+[    0.213122] cpuidle: using governor menu
+[    0.214333] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.214780] ASID allocator initialised with 32768 entries
+[    0.216168] Serial: AMBA PL011 UART driver
+[    0.253619] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.255639] printk: console [ttyAMA0] enabled
+[    0.316902] iommu: Default domain type: Translated
+[    0.317180] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.320758] SCSI subsystem initialized
+[    0.322264] usbcore: registered new interface driver usbfs
+[    0.327598] usbcore: registered new interface driver hub
+[    0.327804] usbcore: registered new device driver usb
+[    0.328759] pps_core: LinuxPPS API ver. 1 registered
+[    0.328779] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.328860] PTP clock support registered
+[    0.365141] vgaarb: loaded
+[    0.368887] clocksource: Switched to clocksource arch_sys_counter
+[    0.425160] NET: Registered PF_INET protocol family
+[    0.429178] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.445438] tcp_listen_portaddr_hash hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.445972] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.446181] TCP bind hash table entries: 4096 (order: 5, 131072 bytes, linear)
+[    0.446476] TCP: Hash tables configured (established 4096 bind 4096)
+[    0.452178] MPTCP token hash table entries: 512 (order: 2, 12288 bytes, linear)
+[    0.452605] UDP hash table entries: 256 (order: 2, 16384 bytes, linear)
+[    0.452883] UDP-Lite hash table entries: 256 (order: 2, 16384 bytes, linear)
+[    0.454610] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.468991] RPC: Registered named UNIX socket transport module.
+[    0.469051] RPC: Registered udp transport module.
+[    0.469078] RPC: Registered tcp transport module.
+[    0.469090] RPC: Registered tcp-with-tls transport module.
+[    0.469101] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.469274] PCI: CLS 0 bytes, default 64
+[    0.474220] kvm [1]: HYP mode not available
+[    0.482387] Trying to unpack rootfs image as initramfs...
+[    0.655064] Freeing initrd memory: 1144K
+[    1.981907] Initialise system trusted keyrings
+[    1.989499] workingset: timestamp_bits=42 max_order=17 bucket_order=0
+[    1.997810] NFS: Registering the id_resolver key type
+[    1.998168] Key type id_resolver registered
+[    1.998229] Key type id_legacy registered
+[    1.998580] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    1.998662] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    2.005732] Key type asymmetric registered
+[    2.005812] Asymmetric key parser 'x509' registered
+[    2.006060] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    2.006729] io scheduler mq-deadline registered
+[    2.006811] io scheduler kyber registered
+[    2.007089] io scheduler bfq registered
+[    2.013055] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.060662] vc-mem: phys_addr:0x00000000 mem_base=0x00000000 mem_size:0x00000000(0 MiB)
+[    2.125954] brd: module loaded
+[    2.157030] loop: module loaded
+[    2.161195] Loading iSCSI transport class v2.0-870.
+[    2.171012] usbcore: registered new interface driver lan78xx
+[    2.171146] usbcore: registered new interface driver smsc95xx
+[    2.171828] dwc_otg: version 3.00a 10-AUG-2012 (platform bus)
+[    2.175440] usbcore: registered new interface driver uas
+[    2.175650] usbcore: registered new interface driver usb-storage
+[    2.177951] mousedev: PS/2 mouse device common for all mice
+[    2.182716] sdhci: Secure Digital Host Controller Interface driver
+[    2.182733] sdhci: Copyright(c) Pierre Ossman
+[    2.183056] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.183941] hid: raw HID events driver (C) Jiri Kosina
+[    2.185768] usbcore: registered new interface driver usbhid
+[    2.185792] usbhid: USB HID core driver
+[    2.191884] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 (0,8000003f) counters available
+[    2.194227] NET: Registered PF_PACKET protocol family
+[    2.195791] Key type dns_resolver registered
+[    2.256970] registered taskstats version 1
+[    2.258654] Loading compiled-in X.509 certificates
+[    2.283200] Demotion targets for Node 0: null
+[    2.285547] Key type .fscrypt registered
+[    2.285598] Key type fscrypt-provisioning registered
+[    2.290766] of_cfs_init
+[    2.292787] of_cfs_init: OK
+[    2.298276] clk: Disabling unused clocks
+[    2.298579] PM: genpd: Disabling unused power domains
+[    2.347696] Freeing unused kernel memory: 2048K
+[    2.349616] Run /init as init process
+[    2.439781] hello_nc: loading out-of-tree module taints kernel.
+[    2.447052] Hello, nc! (hello_nc loaded)
+==========================================
+ Course initramfs ready (busybox static)
+ kernel: Linux (none) 6.18.70-v8-nc #2 SMP PREEMPT Thu Dec 24 10:02:28 -03 2026 aarch64 GNU/Linux
+==========================================
+/bin/sh: can't access tty; job control turned off
+~ # echo === CHECKPOINT 4: module loaded AT BOOT (no commands typed) ===
+/bin/sh: syntax error: unexpected "("
+~ # lsmod
+hello_nc 12288 0 - Live 0xffffffd922be5000 (O)
+~ # cat /sys/module/hello_nc/parameters/name
+nc
+~ # dmesg | grep -i -E "hello_nc|Hello"
+[    2.439781] hello_nc: loading out-of-tree module taints kernel.
+[    2.447052] Hello, nc! (hello_nc loaded)
+~ # echo === CHECKPOINT 1: inspect the .ko we were handed ===
+=== CHECKPOINT 1: inspect the .ko we were handed ===
+~ # modinfo /root/mismatched.ko
+filename:       /root/mismatched.ko
+author:         Embedded Linux & Yocto Course
+description:    Course sample module
+license:        GPL
+parm:           name:who to greet
+srcversion:     54B3D3B66A0721287DB9376
+depends:        
+vermagic:       6.18.70-v8+ SMP preempt mod_unload modversions aarch64
+~ # echo "running kernel: $(uname -r)"
+running kernel: 6.18.70-v8-nc
+~ # echo === CHECKPOINT 2: try to load it ===
+=== CHECKPOINT 2: try to load it ===
+~ # insmod /root/mismatched.ko; echo "insmod exit code: $?"
+insmod: can't insert '/root/mismatched.ko': invalid parameter
+[   11.598910] provided: disagrees about version of symbol _printk
+[   11.599021] provided: Unknown symbol _printk (err -22)
+insmod exit code: 1
+~ # dmesg | tail -6
+[    2.349703]     HOME=/
+[    2.349714]     TERM=linux
+[    2.439781] hello_nc: loading out-of-tree module taints kernel.
+[    2.447052] Hello, nc! (hello_nc loaded)
+[   11.598910] provided: disagrees about version of symbol _printk
+[   11.599021] provided: Unknown symbol _printk (err -22)
+~ # echo === CHECKPOINT 3: manual load cycle of MY module ===
+=== CHECKPOINT 3: manual load cycle of MY module ===
+~ # rmmod hello_nc; dmesg | tail -1
+[   15.596502] Goodbye, nc! (hello_nc unloaded)
+[   15.596502] Goodbye, nc! (hello_nc unloaded)
+~ # insmod /root/hello_nc.ko name=nc; echo "insmod exit code: $?"
+[   16.606759] Hello, nc! (hello_nc loaded)
+insmod exit code: 0
+~ # dmesg | tail -1
+[   16.606759] Hello, nc! (hello_nc loaded)
+~ # cat /sys/module/hello_nc/parameters/name
+nc
+~ # rmmod hello_nc; dmesg | tail -1
+[   19.604626] Goodbye, nc! (hello_nc unloaded)
+[   19.604626] Goodbye, nc! (hello_nc unloaded)
+~ # echo === CHECKPOINT 5a: crashme, plain fault (panic_on_oops=0) ===
+/bin/sh: syntax error: unexpected "("
+~ # cat /proc/sys/kernel/panic_on_oops
+0
+~ # insmod /root/crashme.ko; echo "insmod exit code: $?"
+[   22.616845] crashme: about to write through a bogus pointer...
+[   22.617380] Unable to handle kernel NULL pointer dereference at virtual address 0000000000000010
+[   22.617422] Mem abort info:
+[   22.617432]   ESR = 0x0000000096000046
+[   22.617465]   EC = 0x25: DABT (current EL), IL = 32 bits
+[   22.617486]   SET = 0, FnV = 0
+[   22.617500]   EA = 0, S1PTW = 0
+[   22.617518]   FSC = 0x06: level 2 translation fault
+[   22.617541] Data abort info:
+[   22.617556]   ISV = 0, ISS = 0x00000046, ISS2 = 0x00000000
+[   22.617572]   CM = 0, WnR = 1, TnD = 0, TagAccess = 0
+[   22.617589]   GCS = 0, Overlay = 0, DirtyBit = 0, Xs = 0
+[   22.617641] user pgtable: 4k pages, 39-bit VAs, pgdp=0000000042677000
+[   22.617667] [0000000000000010] pgd=080000004288e403, p4d=080000004288e403, pud=080000004288e403, pmd=0000000000000000
+[   22.618402] Internal error: Oops: 0000000096000046 [#1]  SMP
+[   22.622131] Modules linked in: crashme(O+) [last unloaded: hello_nc(O)]
+[   22.623034] CPU: 0 UID: 0 PID: 82 Comm: insmod Tainted: G           O        6.18.70-v8-nc #2 PREEMPT 
+[   22.623644] Tainted: [O]=OOT_MODULE
+[   22.623831] Hardware name: linux,dummy-virt (DT)
+[   22.624210] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[   22.624567] pc : crash_init+0x28/0xfd0 [crashme]
+[   22.625316] lr : crash_init+0x20/0xfd0 [crashme]
+[   22.625552] sp : ffffffc08041bb20
+[   22.625719] x29: ffffffc08041bb20 x28: ffffffd922be7058 x27: ffffffffffffffff
+[   22.626127] x26: 0000000000000000 x25: ffffffc08041bd40 x24: ffffffc08041bca0
+[   22.626475] x23: 0000000000000000 x22: 0000000000000000 x21: 0000000000000000
+[   22.626834] x20: ffffff8002876d40 x19: ffffffd922beb030 x18: 0000000000000000
+[   22.627205] x17: 9400000091000000 x16: ffffffd940c16ad8 x15: 0000000000000000
+[   22.627566] x14: ffffffffffffffff x13: 2e2e2e7265746e69 x12: 6f70207375676f62
+[   22.627914] x11: 0000000000000058 x10: 0000000000000018 x9 : ffffffd940d49f38
+[   22.628294] x8 : 0000000000057fa8 x7 : 0000000000001236 x6 : 0000000000000000
+[   22.628646] x5 : 0000000000001236 x4 : 0000000000000000 x3 : 0000000000000000
+[   22.628991] x2 : 0000000000000000 x1 : 000000000000dead x0 : 0000000000000010
+[   22.629459] Call trace:
+[   22.629758]  crash_init+0x28/0xfd0 [crashme] (P)
+[   22.630125]  do_one_initcall+0x5c/0x2a0
+[   22.630592]  do_init_module+0x5c/0x268
+[   22.630793]  load_module+0x1860/0x1fc8
+[   22.631002]  __do_sys_init_module+0x170/0x1e8
+[   22.631222]  __arm64_sys_init_module+0x20/0x38
+[   22.631440]  invoke_syscall.constprop.0+0x48/0xf0
+[   22.631674]  el0_svc_common.constprop.0+0x40/0xf0
+[   22.631922]  do_el0_svc+0x24/0x40
+[   22.632096]  el0_svc+0x38/0x120
+[   22.632262]  el0t_64_sync_handler+0xa0/0xe8
+[   22.632531]  el0t_64_sync+0x198/0x1a0
+[   22.632933] Code: 910003fd 97ffffed d2800200 529bd5a1 (b9000001) 
+[   22.633412] ---[ end trace 0000000000000000 ]---
+Segmentation fault
+insmod exit code: 139
+~ # dmesg | tail -50
+[   16.606759] Hello, nc! (hello_nc loaded)
+[   19.604626] Goodbye, nc! (hello_nc unloaded)
+[   22.616845] crashme: about to write through a bogus pointer...
+[   22.617380] Unable to handle kernel NULL pointer dereference at virtual address 0000000000000010
+[   22.617422] Mem abort info:
+[   22.617432]   ESR = 0x0000000096000046
+[   22.617465]   EC = 0x25: DABT (current EL), IL = 32 bits
+[   22.617486]   SET = 0, FnV = 0
+[   22.617500]   EA = 0, S1PTW = 0
+[   22.617518]   FSC = 0x06: level 2 translation fault
+[   22.617541] Data abort info:
+[   22.617556]   ISV = 0, ISS = 0x00000046, ISS2 = 0x00000000
+[   22.617572]   CM = 0, WnR = 1, TnD = 0, TagAccess = 0
+[   22.617589]   GCS = 0, Overlay = 0, DirtyBit = 0, Xs = 0
+[   22.617641] user pgtable: 4k pages, 39-bit VAs, pgdp=0000000042677000
+[   22.617667] [0000000000000010] pgd=080000004288e403, p4d=080000004288e403, pud=080000004288e403, pmd=0000000000000000
+[   22.618402] Internal error: Oops: 0000000096000046 [#1]  SMP
+[   22.622131] Modules linked in: crashme(O+) [last unloaded: hello_nc(O)]
+[   22.623034] CPU: 0 UID: 0 PID: 82 Comm: insmod Tainted: G           O        6.18.70-v8-nc #2 PREEMPT 
+[   22.623644] Tainted: [O]=OOT_MODULE
+[   22.623831] Hardware name: linux,dummy-virt (DT)
+[   22.624210] pstate: 60000005 (nZCv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[   22.624567] pc : crash_init+0x28/0xfd0 [crashme]
+[   22.625316] lr : crash_init+0x20/0xfd0 [crashme]
+[   22.625552] sp : ffffffc08041bb20
+[   22.625719] x29: ffffffc08041bb20 x28: ffffffd922be7058 x27: ffffffffffffffff
+[   22.626127] x26: 0000000000000000 x25: ffffffc08041bd40 x24: ffffffc08041bca0
+[   22.626475] x23: 0000000000000000 x22: 0000000000000000 x21: 0000000000000000
+[   22.626834] x20: ffffff8002876d40 x19: ffffffd922beb030 x18: 0000000000000000
+[   22.627205] x17: 9400000091000000 x16: ffffffd940c16ad8 x15: 0000000000000000
+[   22.627566] x14: ffffffffffffffff x13: 2e2e2e7265746e69 x12: 6f70207375676f62
+[   22.627914] x11: 0000000000000058 x10: 0000000000000018 x9 : ffffffd940d49f38
+[   22.628294] x8 : 0000000000057fa8 x7 : 0000000000001236 x6 : 0000000000000000
+[   22.628646] x5 : 0000000000001236 x4 : 0000000000000000 x3 : 0000000000000000
+[   22.628991] x2 : 0000000000000000 x1 : 000000000000dead x0 : 0000000000000010
+[   22.629459] Call trace:
+[   22.629758]  crash_init+0x28/0xfd0 [crashme] (P)
+[   22.630125]  do_one_initcall+0x5c/0x2a0
+[   22.630592]  do_init_module+0x5c/0x268
+[   22.630793]  load_module+0x1860/0x1fc8
+[   22.631002]  __do_sys_init_module+0x170/0x1e8
+[   22.631222]  __arm64_sys_init_module+0x20/0x38
+[   22.631440]  invoke_syscall.constprop.0+0x48/0xf0
+[   22.631674]  el0_svc_common.constprop.0+0x40/0xf0
+[   22.631922]  do_el0_svc+0x24/0x40
+[   22.632096]  el0_svc+0x38/0x120
+[   22.632262]  el0t_64_sync_handler+0xa0/0xe8
+[   22.632531]  el0t_64_sync+0x198/0x1a0
+[   22.632933] Code: 910003fd 97ffffed d2800200 529bd5a1 (b9000001) 
+[   22.633412] ---[ end trace 0000000000000000 ]---
+~ # echo Tainted:; grep Tainted /proc/sys/kernel/tainted 2>/dev/null || cat /pro
+c/sys/kernel/tainted
+Tainted:
+4224
+~ # echo SESSION1_DONE
+SESSION1_DONE
+~ # poweroff -f
+[   28.614456] reboot: Power down
+QEMU_EXIT=0
