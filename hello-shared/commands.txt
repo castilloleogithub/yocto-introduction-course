@@ -1,0 +1,33 @@
+# Reproducible command list — L1 (run from the hello-shared/ directory, in Bash)
+# Environment setup
+export CROSS_COMPILE=aarch64-linux-gnu-
+export PATH="$PATH:/usr/bin"
+
+# 1. Clean previous outputs
+make clean
+
+# 2. Build executable and shared library
+make
+
+# 3. Check the architecture of both artifacts
+file hello
+file libmessage.so
+
+# 4. Inspect dynamic linkage: dependencies and runtime search path
+readelf -d hello | grep -E 'NEEDED|RUNPATH|RPATH'
+readelf -d libmessage.so | grep -E 'NEEDED|SONAME'
+
+# 5. Inspect symbols: print_message undefined in hello, defined in libmessage.so
+readelf -sW hello | grep -w print_message
+readelf -sW libmessage.so | grep -w print_message
+
+# 6. Identify the C output routine used by message.c and which library supplies it
+readelf -sW libmessage.so | grep ' UND '
+
+# ---------------------------------------------------------------------------
+# OPTIONAL — hardware commands (the automated verifier does NOT run these)
+# Requires ARM64 hardware with a compatible C runtime.
+# ---------------------------------------------------------------------------
+# scp hello libmessage.so <user>@<rpi4>:/home/<user>/
+# ssh <user>@<rpi4> 'cd /home/<user> && ./hello'
+# Expected output: Hello from a shared library!

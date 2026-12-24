@@ -1,0 +1,5 @@
+=== file hello ===
+hello: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=e76abf03c4942e4f35a6e06e6a3ccc70a9cd5c5f, for GNU/Linux 3.7.0, not stripped
+
+=== file libmessage.so ===
+libmessage.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=18b846ed0b82346f0242445dfeaf274dee721059, not stripped
