@@ -1,0 +1,2 @@
+02-uboot/u-boot.bin:          data
+02-uboot/bcm2711-rpi-4-b.dtb: Device Tree Blob version 17, size=36792, boot CPU=0, string block size=3104, DT structure block size=33616
