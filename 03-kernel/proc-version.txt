@@ -1,0 +1,1 @@
+Linux version 6.18.70-v8-nc (nc@nc) (aarch64-linux-gnu-gcc (Debian 16.2.0-8) 16.2.0, GNU ld (GNU Binutils for Debian) 2.47.50.20261212) #2 SMP PREEMPT Thu Dec 24 10:02:28 -03 2026
